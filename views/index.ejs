@@ -1,0 +1,43 @@
+<%- include('header') %>
+<div class="main">
+    <div class="side-image">
+        <img src="images/photo.jpg" class="side-image-content">
+    </div>
+    <div class="main-container" id="about_target">
+        <h1 class="main-title"><%= t('name') %>
+        <br><%= t('profession') %></h1>
+
+        <p class="main-description" id="typed-text"></p>
+    </div>
+</div>
+
+<div class="projects">
+    <h2 class="projects-title"><%= t('projects_title') %></h2>
+    <div class="projects-wrapper">
+        <button class="nav left" onclick="document.getElementById('projects').scrollBy({left: -400, behavior: 'smooth'})">←</button>
+        
+        <div class="projects-container" id="projects">
+            <a href="https://cyberbit.onrender.com/" target="_blank" class="project-card">
+                <img src="projects-img/cyberbit.png" class="project-image">
+                <div class="project-description">
+                    <h3 class="project-title">Cyberbit</h3>
+                    <p><%= t('project_cyberbit_desc') %></p>
+                    <span><b><%= t('note') %>:</b> <%= t('project_cyberbit_note') %></span>
+                </div>
+            </a>
+
+            <a href="https://forum-pfue.onrender.com" target="_blank" class="project-card">
+                <img src="projects-img/forum.png" class="project-image">
+                <div class="project-description">
+                    <h3 class="project-title">Forum</h3>
+                    <p><%= t('project_forum_desc') %></p>
+                    <span><b><%= t('note') %>:</b> <%= t('project_forum_note') %></span>
+                </div>
+            </a>
+        </div>
+
+        <button class="nav right" onclick="document.getElementById('projects').scrollBy({left: 400, behavior: 'smooth'})">→</button>
+    </div>
+</div>
+
+<%- include('footer') %>

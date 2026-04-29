@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Xealian's Portfolio</title>
+</head>
+<body>
+<div class="header">
+    <ul class="header-buttons-container">
+        <li class="header-buttons">
+            <a href="#about_target">
+                <button class="header-button"><%= t('nav_about') %></button>
+            </a>
+        </li>
+        <li class="header-buttons">
+            <a href="#projects">
+                <button class="header-button"><%= t('nav_projects') %></button>
+            </a>
+        </li>
+        <li class="header-buttons">
+            <a href="#contacts">
+                <button class="header-button"><%= t('nav_contacts') %></button>
+            </a>
+        </li>
+    </ul>
+
+    <div class="side-buttons-container">
+        <div class="theme-container">
+            <button class="header-button theme-toggle" id="theme-button">
+                <span class="theme-icon">🌙</span>
+            </button>
+        </div>
+
+        <div class="lang-dropdown">
+            <% 
+                const langMap = {
+                    'ru': { label: 'RU', icon: 'russia-icon.png' },
+                    'ua': { label: 'UA', icon: 'ukraine-icon.png' },
+                    'en': { label: 'EN', icon: 'grbr-icon.png' },
+                    'dk': { label: 'DK', icon: 'denmark-icon.png' }
+                };
+                const current = langMap[i18n.language] || langMap['en'];
+            %>
+            <button class="header-button lang-switcher" id="lang-current">
+                <img src="images/<%= current.icon %>" class="flag-icon"> <%= current.label %>
+            </button>
+            <div class="lang-menu">
+                <div class="lang-option" onclick="changeLang('ru')">
+                    <img src="images/russia-icon.png" class="flag-icon"> Русский
+                </div>
+                <div class="lang-option" onclick="changeLang('ua')">
+                    <img src="images/ukraine-icon.png" class="flag-icon"> Українська
+                </div>
+                <div class="lang-option" onclick="changeLang('en')">
+                    <img src="images/grbr-icon.png" class="flag-icon"> English
+                </div>
+                <div class="lang-option" onclick="changeLang('dk')">
+                    <img src="images/denmark-icon.png" class="flag-icon"> Dansk
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script>
+    function changeLang(lang) {
+        const url = new URL(window.location.href);
+        url.searchParams.set('lng', lang);
+        url.hash = "";
+        window.location.href = url.toString();
+    }
+</script>
+
+<script>
+    function changeLang(lang) {
+        const url = new URL(window.location.href);
+        url.searchParams.set('lng', lang);
+        window.location.href = url.toString();
+    }
+</script>
+
+    

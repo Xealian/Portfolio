@@ -1,0 +1,54 @@
+<button id="backToTop" class="back-to-top" onclick="scrollToTop()">↑</button>
+<div class="footer" id="contacts">
+    <div class="footer-container">
+        <ul class="footer-list">
+            <li class="footer-link">
+                <a href="https://github.com/Xealian" target="_blank">
+                    <img src="images/gh-icon-d.png" alt="GitHub" class="footer-icon">
+                    GitHub
+                </a>
+            </li>
+            <li class="footer-link">
+                <img src="images/tg-icon-d.png" alt="Telegram" class="footer-icon">
+                <a href="https://t.me/xeal1an" target="_blank">Telegram</a>
+            </li>
+            <li class="footer-link">
+                <img src="images/dc-icon-d.png" alt="Discord" class="footer-icon">
+                <a href="https://discord.com/users/645625218450063403" target="_blank">Discord</a>
+            </li>
+        </ul>
+        <ul class="footer-list">
+            <li class="footer-link">
+                <img src="images/email-icon-d.png" alt="Email" class="footer-icon">
+                <a href="mailto:kovalenko112007@gmail.com">kovalenko112007@gmail.com</a>
+            </li>
+            <li class="footer-link">
+                <img src="images/denmark-icon.png" alt="Phone" class="footer-icon">
+                <a href="tel:+4571552691">+45 71 55 26 91</a>
+            </li>
+            <li class="footer-link">
+                <img src="images/ukraine-icon.png" alt="Phone" class="footer-icon">
+                <a href="tel:+380661380244">+380 66 138 02 44</a>
+            </li>
+        </ul>
+    </div>
+    <hr class="footer-separator">
+    <nav class="bottom-footer-text">
+        <p><%= t('footer_rights') %></p>
+    </nav>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.11"></script>
+<script>
+    const translatedBio = <%- JSON.stringify(t('typed_bio')) %>;
+    let typed = new Typed('#typed-text', {
+        strings: [translatedBio],
+        typeSpeed: 0.1,
+        backSpeed: 0,
+        loop: false,
+        showCursor: false
+    });
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

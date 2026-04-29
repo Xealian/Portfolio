@@ -1,0 +1,15 @@
+{
+  "nav_about": "Om mig",
+  "nav_projects": "Projekter",
+  "nav_contacts": "Kontakter",
+  "name": "Maksym Kovalenko",
+  "profession": "Frontend-udvikler",
+  "projects_title": "Mine projekter",
+  "note": "Bemærk",
+  "project_cyberbit_desc": "En webapplikation til valutaomregning. Brugere kan indtaste et beløb i USD og vælge en valuta for at få en automatisk beregning.",
+  "project_cyberbit_note": "responsivt design mangler, da dette er et af mine første projekter. Hovedfokus var på funktionalitet.",
+  "project_forum_desc": "En platform til udgivelse og diskussion af spørgsmål. Brugere kan vælge en kategori og stille et spørgsmål.",
+  "project_forum_note": "responsivt design mangler. Muligheden for at svare er deaktiveret for at bevare projektets udseende.",
+  "footer_rights": "© 2026 Min Portefølje. Alle rettigheder forbeholdes.",
+  "typed_bio": "Hej! Jeg er Maksym, en frontend-udvikler. Jeg har programmeret i omkring 5 år. Jeg startede med Python, men med tiden indså jeg, at jeg bedre kan lide at skabe grænseflader og arbejde med den visuelle del af hjemmesider, så jeg skiftede til frontend. Lige nu udvikler jeg mig inden for HTML, CSS og JavaScript, laver mine egne projekter og forbedrer løbende mine færdigheder. Jeg kan godt lide at skabe pæne, brugervenlige og behagelige grænseflader uden overvældende design. I øjeblikket fortsætter jeg med at øve mig ved at skabe forskellige projekter og studere moderne tilgange til webudvikling. Samtidig lærer jeg nye teknologier for at udvide mine muligheder."
+}

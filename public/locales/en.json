@@ -1,0 +1,15 @@
+{
+  "nav_about": "About me",
+  "nav_projects": "Projects",
+  "nav_contacts": "Contacts",
+  "name": "Maksym Kovalenko",
+  "profession": "Frontend Developer",
+  "projects_title": "My Projects",
+  "note": "Note",
+  "project_cyberbit_desc": "A web application for currency conversion. Users can enter an amount in USD and select a currency to get an automatic conversion calculation.",
+  "project_cyberbit_note": "responsive design is missing as this is one of my first projects. The main focus was on functionality.",
+  "project_forum_desc": "A platform for publishing and discussing questions. Users can choose a category and ask a question to structure the content.",
+  "project_forum_note": "responsive design is missing. Posting and replying are currently disabled to maintain the project's appearance.",
+  "footer_rights": "© 2026 My Portfolio. All rights reserved.",
+  "typed_bio": "Hi! I'm Maksym, a frontend developer. I've been programming for about 5 years. I started with Python, but over time I realized that I enjoy creating interfaces and working on the visual part of websites more, so I switched to frontend. Currently, I'm developing my skills in HTML, CSS, and JavaScript, building my own projects and steadily improving. I like creating clean, user-friendly, and pleasant interfaces without overloaded designs. Right now, I continue to practice by creating various projects and studying modern web development approaches. At the same time, I'm learning new technologies to expand my capabilities."
+}
